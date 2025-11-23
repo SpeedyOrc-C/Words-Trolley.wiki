@@ -1,0 +1,1 @@
+Welcome to the Words Trolley wiki!
