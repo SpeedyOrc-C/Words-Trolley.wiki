@@ -4,7 +4,7 @@
 
 ## Choose another transliteration scheme
 
-Change it at “**Settings** > **Transliteration Scheme** > **When editing**”.
+Change it at “**Settings** > **Egyptian** > **Transliteration Scheme** > **When editing**”.
 
 Of course, you can use Gardiner as long as you have a supported keyboard layout.
 
