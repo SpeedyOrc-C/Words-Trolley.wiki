@@ -30,22 +30,29 @@ Some symbols share the same sound, press their number at the left to choose the 
 
 e.g. If you type `mr`, you’ll get `1.𓌻 2.𓌸 3.𓌹 4.𓈘`. If 𓈘 is what you want, press `4`. Pressing space always selects the 1st one (𓌻).
 
-### Very common symbols/determinatives
+### Common symbols & determinatives
 
 These symbols can be typed by pressing their corresponding number, without pressing space afterwards.
 
-|Number|Symbol|
-|-:|:-|
-|1|𓏤|
-|2|𓏭|
-|3|𓏥|
-|4|𓏲|
-|5|𓂜|
-|6|𓏛|
-|7|𓏜|
-|8|𓀭|
-|9|𓁐|
-|0|𓀀|
+| Number | Symbol |
+| -----: | :----- |
+|      1 | 𓏤      |
+|      2 | 𓏭      |
+|      3 | 𓏥      |
+|      4 | 𓏲      |
+|      5 | 𓂜      |
+|      6 | 𓏛      |
+|      7 | 𓏜      |
+|      8 | 𓀭      |
+|      9 | 𓁐      |
+|      0 | 𓀀      |
+
+### Gardiner’s Sign List
+
+Press the button with letter **G** written on it to open Gardiner’s sign list, click on a sign in it to insert.
+
+You can also type Gardiner code after a slash `/`.
+e.g. 𓀀 can be typed with `/a1` or `/A1`.
 
 ## Stacking
 
@@ -73,7 +80,7 @@ We have another set of schemas for typing determinatives without a sound. You ca
 
 The aim of this method is to replace Gardiner’s list, associating each determinative to a word in **your language** as mnemonics. More schemas are coming soon, feel free to propose in an issue.
 
-## Xiaohe Kmt (小鹤埃及)
+## Xiaohuan (小鹮)
 
 Each determinative is assigned a similar Chinese character, and the Mandarin pronunciation’s initial of that character is used to index the determinatives.
 
@@ -83,7 +90,3 @@ Each determinative is assigned a similar Chinese character, and the Mandarin pro
 # Crazy shortcuts
 
 If you find you’re selecting the first candidate with space and then immediately press `-` or `=` to stack it, you can omit the space and directly press `-` or `=`.
-
-# Gardiner’s list
-
-You’ll see the complete Gardiner’s list below the controls. Click on them to insert.
